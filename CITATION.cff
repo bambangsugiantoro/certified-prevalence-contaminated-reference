@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Code and results: certified prevalence lower bound for AI-generated images with a contaminated reference sample"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+authors:
+  - family-names: Sugiantoro
+    given-names: Bambang
+    orcid: "https://orcid.org/0000-0002-7548-8122"
+    affiliation: "Department of Informatics, UIN Sunan Kalijaga, Yogyakarta, Indonesia"
+  - family-names: Solekhudin
+    given-names: Imam
+    affiliation: "Department of Mathematics, Universitas Gadjah Mada, Yogyakarta, Indonesia"
+repository-code: "https://github.com/bambangsugiantoro/certified-prevalence-contaminated-reference"
+keywords:
+  - prevalence estimation
+  - AI-generated image detection
+  - contaminated reference sample
