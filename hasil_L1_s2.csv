@@ -1,0 +1,811 @@
+generator,kontaminan,eta,metode,pi,validitas,frac_kebenaran,reps
+g_VQGAN,poison_low,0,naif,0.03,1.0,0.5759028966517642,100
+g_VQGAN,poison_low,0,koreksi_eta,0.03,1.0,0.5759028966517642,100
+g_VQGAN,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.5759028966517642,100
+g_VQGAN,poison_low,0.01,naif,0.03,1.0,0.5932449838652553,100
+g_VQGAN,poison_low,0.01,koreksi_eta,0.03,1.0,0.5878388896373681,100
+g_VQGAN,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.5903707841178611,100
+g_VQGAN,poison_low,0.05,naif,0.03,1.0,0.6157680896819179,100
+g_VQGAN,poison_low,0.05,koreksi_eta,0.03,1.0,0.5808107754662607,100
+g_VQGAN,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.5950878718253927,100
+g_VQGAN,poison_low,0.1,naif,0.03,0.9,0.7183932679163157,100
+g_VQGAN,poison_low,0.1,koreksi_eta,0.03,1.0,0.5676092324895405,100
+g_VQGAN,poison_low,0.1,koreksi_eta_setengah,0.03,0.99,0.6038741728704625,100
+g_VQGAN,poison_low,0.2,naif,0.03,0.05,1.4185707669795018,100
+g_VQGAN,poison_low,0.2,koreksi_eta,0.03,1.0,0.5538844261319404,100
+g_VQGAN,poison_low,0.2,koreksi_eta_setengah,0.03,0.89,0.7402818929252644,100
+g_VQGAN,fake_same_gen,0,naif,0.03,1.0,0.5771366832433324,100
+g_VQGAN,fake_same_gen,0,koreksi_eta,0.03,1.0,0.5771366832433324,100
+g_VQGAN,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.5771366832433324,100
+g_VQGAN,fake_same_gen,0.01,naif,0.03,1.0,0.2395613359713824,100
+g_VQGAN,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.23229528257085874,100
+g_VQGAN,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.23594421540019603,100
+g_VQGAN,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_VQGAN,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0,naif,0.03,1.0,0.5765788865691961,100
+g_VQGAN,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.5765788865691961,100
+g_VQGAN,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.5765788865691961,100
+g_VQGAN,fake_seen_gens,0.01,naif,0.03,1.0,0.28284766650343246,100
+g_VQGAN,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.27665016169192863,100
+g_VQGAN,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.2797274990834425,100
+g_VQGAN,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_VQGAN,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CIPS,poison_low,0,naif,0.03,1.0,0.6651860116981761,100
+g_CIPS,poison_low,0,koreksi_eta,0.03,1.0,0.6651860116981761,100
+g_CIPS,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.6651860116981761,100
+g_CIPS,poison_low,0.01,naif,0.03,1.0,0.658149481655717,100
+g_CIPS,poison_low,0.01,koreksi_eta,0.03,1.0,0.655980927232504,100
+g_CIPS,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.6570707369369999,100
+g_CIPS,poison_low,0.05,naif,0.03,0.99,0.6746896845203763,100
+g_CIPS,poison_low,0.05,koreksi_eta,0.03,1.0,0.6569153443248954,100
+g_CIPS,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.6645046512049276,100
+g_CIPS,poison_low,0.1,naif,0.03,0.9,0.7731653060345901,100
+g_CIPS,poison_low,0.1,koreksi_eta,0.03,1.0,0.665224548227293,100
+g_CIPS,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.68786877656881,100
+g_CIPS,poison_low,0.2,naif,0.03,0.1,1.4237341199802047,100
+g_CIPS,poison_low,0.2,koreksi_eta,0.03,1.0,0.6434213809207211,100
+g_CIPS,poison_low,0.2,koreksi_eta_setengah,0.03,0.86,0.7841142747786845,100
+g_CIPS,fake_same_gen,0,naif,0.03,1.0,0.6590339019798997,100
+g_CIPS,fake_same_gen,0,koreksi_eta,0.03,1.0,0.6590339019798997,100
+g_CIPS,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.6590339019798997,100
+g_CIPS,fake_same_gen,0.01,naif,0.03,1.0,0.2828094567375436,100
+g_CIPS,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.27624113062484434,100
+g_CIPS,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.2794980340026415,100
+g_CIPS,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_CIPS,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0,naif,0.03,1.0,0.659053340198813,100
+g_CIPS,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.659053340198813,100
+g_CIPS,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.659053340198813,100
+g_CIPS,fake_seen_gens,0.01,naif,0.03,1.0,0.3697778858415405,100
+g_CIPS,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.36517418340274255,100
+g_CIPS,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.3674417059592439,100
+g_CIPS,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_CIPS,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_LaMa,poison_low,0,naif,0.03,1.0,0.5168566895178932,100
+g_LaMa,poison_low,0,koreksi_eta,0.03,1.0,0.5168566895178932,100
+g_LaMa,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.5168566895178932,100
+g_LaMa,poison_low,0.01,naif,0.03,1.0,0.5223858552467826,100
+g_LaMa,poison_low,0.01,koreksi_eta,0.03,1.0,0.516023670093113,100
+g_LaMa,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.5191529731669832,100
+g_LaMa,poison_low,0.05,naif,0.03,1.0,0.5499105203842923,100
+g_LaMa,poison_low,0.05,koreksi_eta,0.03,1.0,0.5058212374735125,100
+g_LaMa,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.5233759582395298,100
+g_LaMa,poison_low,0.1,naif,0.03,0.95,0.673291216995203,100
+g_LaMa,poison_low,0.1,koreksi_eta,0.03,1.0,0.5034082490596403,100
+g_LaMa,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.5503021214515851,100
+g_LaMa,poison_low,0.2,naif,0.03,0.08,1.3792783333030532,100
+g_LaMa,poison_low,0.2,koreksi_eta,0.03,1.0,0.49619466908952864,100
+g_LaMa,poison_low,0.2,koreksi_eta_setengah,0.03,0.88,0.711520115031674,100
+g_LaMa,fake_same_gen,0,naif,0.03,1.0,0.5099121676511134,100
+g_LaMa,fake_same_gen,0,koreksi_eta,0.03,1.0,0.5099121676511134,100
+g_LaMa,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.5099121676511134,100
+g_LaMa,fake_same_gen,0.01,naif,0.03,1.0,0.19242627532097706,100
+g_LaMa,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.1839371562714849,100
+g_LaMa,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.18817037286267438,100
+g_LaMa,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_LaMa,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0,naif,0.03,1.0,0.518618663856157,100
+g_LaMa,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.518618663856157,100
+g_LaMa,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.518618663856157,100
+g_LaMa,fake_seen_gens,0.01,naif,0.03,1.0,0.20700237730488544,100
+g_LaMa,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.19979856029237178,100
+g_LaMa,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.20328662992497545,100
+g_LaMa,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_LaMa,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FLUX 1 Dev,poison_low,0,naif,0.03,1.0,0.4279655538189572,100
+g_FLUX 1 Dev,poison_low,0,koreksi_eta,0.03,1.0,0.4279655538189572,100
+g_FLUX 1 Dev,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.4279655538189572,100
+g_FLUX 1 Dev,poison_low,0.01,naif,0.03,1.0,0.4293448775414792,100
+g_FLUX 1 Dev,poison_low,0.01,koreksi_eta,0.03,1.0,0.41593275662389356,100
+g_FLUX 1 Dev,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.422476488824756,100
+g_FLUX 1 Dev,poison_low,0.05,naif,0.03,1.0,0.47248198934335983,100
+g_FLUX 1 Dev,poison_low,0.05,koreksi_eta,0.03,1.0,0.39807102682292156,100
+g_FLUX 1 Dev,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.4318120241869823,100
+g_FLUX 1 Dev,poison_low,0.1,naif,0.03,0.86,0.6933197432120319,100
+g_FLUX 1 Dev,poison_low,0.1,koreksi_eta,0.03,1.0,0.41588549908078565,100
+g_FLUX 1 Dev,poison_low,0.1,koreksi_eta_setengah,0.03,0.99,0.5108237833878068,100
+g_FLUX 1 Dev,poison_low,0.2,naif,0.03,0.05,1.3955050137870555,100
+g_FLUX 1 Dev,poison_low,0.2,koreksi_eta,0.03,1.0,0.39539157688626947,100
+g_FLUX 1 Dev,poison_low,0.2,koreksi_eta_setengah,0.03,0.94,0.681920287545711,100
+g_FLUX 1 Dev,fake_same_gen,0,naif,0.03,1.0,0.41992173248246634,100
+g_FLUX 1 Dev,fake_same_gen,0,koreksi_eta,0.03,1.0,0.41992173248246634,100
+g_FLUX 1 Dev,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.41992173248246634,100
+g_FLUX 1 Dev,fake_same_gen,0.01,naif,0.03,1.0,0.11999837802790654,100
+g_FLUX 1 Dev,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.10784328822949883,100
+g_FLUX 1 Dev,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.11371345927494876,100
+g_FLUX 1 Dev,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0,naif,0.03,1.0,0.41592461299051153,100
+g_FLUX 1 Dev,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.41592461299051153,100
+g_FLUX 1 Dev,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.41592461299051153,100
+g_FLUX 1 Dev,fake_seen_gens,0.01,naif,0.03,1.0,0.07918805019340266,100
+g_FLUX 1 Dev,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.06860298336083041,100
+g_FLUX 1 Dev,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.07382005166022292,100
+g_FLUX 1 Dev,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_FLUX 1 Dev,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FaceSynthetics,poison_low,0,naif,0.03,1.0,0.5355159491622216,100
+g_FaceSynthetics,poison_low,0,koreksi_eta,0.03,1.0,0.5355159491622216,100
+g_FaceSynthetics,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.5355159491622216,100
+g_FaceSynthetics,poison_low,0.01,naif,0.03,1.0,0.5397090563862849,100
+g_FaceSynthetics,poison_low,0.01,koreksi_eta,0.03,1.0,0.5332078116755008,100
+g_FaceSynthetics,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.5363133152782888,100
+g_FaceSynthetics,poison_low,0.05,naif,0.03,1.0,0.5850328911287564,100
+g_FaceSynthetics,poison_low,0.05,koreksi_eta,0.03,1.0,0.5456104453157147,100
+g_FaceSynthetics,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.5626443787649843,100
+g_FaceSynthetics,poison_low,0.1,naif,0.03,0.92,0.7321608318576979,100
+g_FaceSynthetics,poison_low,0.1,koreksi_eta,0.03,1.0,0.5395725889911254,100
+g_FaceSynthetics,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.592141971246416,100
+g_FaceSynthetics,poison_low,0.2,naif,0.03,0.05,1.397083231009807,100
+g_FaceSynthetics,poison_low,0.2,koreksi_eta,0.03,1.0,0.5125493247313978,100
+g_FaceSynthetics,poison_low,0.2,koreksi_eta_setengah,0.03,0.89,0.7259644914524911,100
+g_FaceSynthetics,fake_same_gen,0,naif,0.03,1.0,0.5463723001508229,100
+g_FaceSynthetics,fake_same_gen,0,koreksi_eta,0.03,1.0,0.5463723001508229,100
+g_FaceSynthetics,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.5463723001508229,100
+g_FaceSynthetics,fake_same_gen,0.01,naif,0.03,1.0,0.19745332301501445,100
+g_FaceSynthetics,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.18975791326609295,100
+g_FaceSynthetics,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.19356373108715658,100
+g_FaceSynthetics,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0,naif,0.03,1.0,0.5338387975987948,100
+g_FaceSynthetics,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.5338387975987948,100
+g_FaceSynthetics,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.5338387975987948,100
+g_FaceSynthetics,fake_seen_gens,0.01,naif,0.03,1.0,0.2179534055665097,100
+g_FaceSynthetics,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.20948823009522824,100
+g_FaceSynthetics,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.2136567840745834,100
+g_FaceSynthetics,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_FaceSynthetics,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_ADM,poison_low,0,naif,0.03,1.0,0.4057398724073022,100
+g_ADM,poison_low,0,koreksi_eta,0.03,1.0,0.4057398724073022,100
+g_ADM,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.4057398724073022,100
+g_ADM,poison_low,0.01,naif,0.03,1.0,0.4228083789885257,100
+g_ADM,poison_low,0.01,koreksi_eta,0.03,1.0,0.41170006103950646,100
+g_ADM,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.4172469524046913,100
+g_ADM,poison_low,0.05,naif,0.03,1.0,0.4975319120618679,100
+g_ADM,poison_low,0.05,koreksi_eta,0.03,1.0,0.4188134612363567,100
+g_ADM,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.45067613713740523,100
+g_ADM,poison_low,0.1,naif,0.03,0.93,0.6759802752255064,100
+g_ADM,poison_low,0.1,koreksi_eta,0.03,1.0,0.39432766753088044,100
+g_ADM,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.4778997328181812,100
+g_ADM,poison_low,0.2,naif,0.03,0.05,1.37485558201777,100
+g_ADM,poison_low,0.2,koreksi_eta,0.03,1.0,0.3863881980426455,100
+g_ADM,poison_low,0.2,koreksi_eta_setengah,0.03,0.92,0.6504621188312121,100
+g_ADM,fake_same_gen,0,naif,0.03,1.0,0.4148484430110945,100
+g_ADM,fake_same_gen,0,koreksi_eta,0.03,1.0,0.4148484430110945,100
+g_ADM,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.4148484430110945,100
+g_ADM,fake_same_gen,0.01,naif,0.03,1.0,0.11433021011797452,100
+g_ADM,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.10507703416144838,100
+g_ADM,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.10961480308864135,100
+g_ADM,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_ADM,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0,naif,0.03,1.0,0.4291967084162534,100
+g_ADM,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.4291967084162534,100
+g_ADM,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.4291967084162534,100
+g_ADM,fake_seen_gens,0.01,naif,0.03,1.0,0.08715196502600904,100
+g_ADM,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.0751670176178977,100
+g_ADM,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.08096410468806724,100
+g_ADM,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_ADM,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CycleGAN,poison_low,0,naif,0.03,1.0,0.590764472481144,100
+g_CycleGAN,poison_low,0,koreksi_eta,0.03,1.0,0.590764472481144,100
+g_CycleGAN,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.590764472481144,100
+g_CycleGAN,poison_low,0.01,naif,0.03,1.0,0.5922040365817186,100
+g_CycleGAN,poison_low,0.01,koreksi_eta,0.03,1.0,0.5874751111264331,100
+g_CycleGAN,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.5898348049129236,100
+g_CycleGAN,poison_low,0.05,naif,0.03,1.0,0.6226783687737527,100
+g_CycleGAN,poison_low,0.05,koreksi_eta,0.03,1.0,0.5895039304479622,100
+g_CycleGAN,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.6028534189425213,100
+g_CycleGAN,poison_low,0.1,naif,0.03,0.92,0.7346987519010747,100
+g_CycleGAN,poison_low,0.1,koreksi_eta,0.03,1.0,0.5839728734563959,100
+g_CycleGAN,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.6200529841699568,100
+g_CycleGAN,poison_low,0.2,naif,0.03,0.13,1.407484104462156,100
+g_CycleGAN,poison_low,0.2,koreksi_eta,0.03,1.0,0.5789212940540444,100
+g_CycleGAN,poison_low,0.2,koreksi_eta_setengah,0.03,0.9,0.7561584755817896,100
+g_CycleGAN,fake_same_gen,0,naif,0.03,1.0,0.5951823663968476,100
+g_CycleGAN,fake_same_gen,0,koreksi_eta,0.03,1.0,0.5951823663968476,100
+g_CycleGAN,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.5951823663968476,100
+g_CycleGAN,fake_same_gen,0.01,naif,0.03,1.0,0.23807838444256554,100
+g_CycleGAN,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.2311254723748406,100
+g_CycleGAN,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.23457789875071652,100
+g_CycleGAN,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_CycleGAN,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0,naif,0.03,1.0,0.5895979920846921,100
+g_CycleGAN,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.5895979920846921,100
+g_CycleGAN,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.5895979920846921,100
+g_CycleGAN,fake_seen_gens,0.01,naif,0.03,1.0,0.2839814928657558,100
+g_CycleGAN,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.27780019774895826,100
+g_CycleGAN,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.28089468159590597,100
+g_CycleGAN,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_CycleGAN,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_IMLE,poison_low,0,naif,0.03,1.0,0.6968844271084749,100
+g_IMLE,poison_low,0,koreksi_eta,0.03,1.0,0.6968844271084749,100
+g_IMLE,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.6968844271084749,100
+g_IMLE,poison_low,0.01,naif,0.03,1.0,0.7046671412079148,100
+g_IMLE,poison_low,0.01,koreksi_eta,0.03,1.0,0.7030144734619672,100
+g_IMLE,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.7038414326910579,100
+g_IMLE,poison_low,0.05,naif,0.03,1.0,0.7068372366638208,100
+g_IMLE,poison_low,0.05,koreksi_eta,0.03,1.0,0.6942490732371728,100
+g_IMLE,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.699850131191562,100
+g_IMLE,poison_low,0.1,naif,0.03,0.9,0.7763205107141161,100
+g_IMLE,poison_low,0.1,koreksi_eta,0.03,1.0,0.6912181896533337,100
+g_IMLE,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.7066230339800366,100
+g_IMLE,poison_low,0.2,naif,0.03,0.09,1.3880066232441544,100
+g_IMLE,poison_low,0.2,koreksi_eta,0.03,1.0,0.6861672010911367,100
+g_IMLE,poison_low,0.2,koreksi_eta_setengah,0.03,0.87,0.7881871762543401,100
+g_IMLE,fake_same_gen,0,naif,0.03,1.0,0.7038321939192087,100
+g_IMLE,fake_same_gen,0,koreksi_eta,0.03,1.0,0.7038321939192087,100
+g_IMLE,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.7038321939192087,100
+g_IMLE,fake_same_gen,0.01,naif,0.03,1.0,0.3126877035600475,100
+g_IMLE,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.30574689721383724,100
+g_IMLE,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.3092156883386463,100
+g_IMLE,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_IMLE,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0,naif,0.03,1.0,0.6970147416018861,100
+g_IMLE,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.6970147416018861,100
+g_IMLE,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.6970147416018861,100
+g_IMLE,fake_seen_gens,0.01,naif,0.03,1.0,0.4136909484923,100
+g_IMLE,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.40963740461875575,100
+g_IMLE,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.4116734302247325,100
+g_IMLE,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_IMLE,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Latent Diffusion,poison_low,0,naif,0.03,1.0,0.5199213219578893,100
+g_Latent Diffusion,poison_low,0,koreksi_eta,0.03,1.0,0.5199213219578893,100
+g_Latent Diffusion,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.5199213219578893,100
+g_Latent Diffusion,poison_low,0.01,naif,0.03,1.0,0.5291302636382745,100
+g_Latent Diffusion,poison_low,0.01,koreksi_eta,0.03,1.0,0.5202540443231161,100
+g_Latent Diffusion,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.5246694016389951,100
+g_Latent Diffusion,poison_low,0.05,naif,0.03,1.0,0.5712154779011424,100
+g_Latent Diffusion,poison_low,0.05,koreksi_eta,0.03,1.0,0.5213616853972116,100
+g_Latent Diffusion,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.542438050864259,100
+g_Latent Diffusion,poison_low,0.1,naif,0.03,0.92,0.6948411355920772,100
+g_Latent Diffusion,poison_low,0.1,koreksi_eta,0.03,1.0,0.49632122397734196,100
+g_Latent Diffusion,poison_low,0.1,koreksi_eta_setengah,0.03,0.98,0.5600812843790011,100
+g_Latent Diffusion,poison_low,0.2,naif,0.03,0.06,1.4120055484081209,100
+g_Latent Diffusion,poison_low,0.2,koreksi_eta,0.03,1.0,0.507696526064739,100
+g_Latent Diffusion,poison_low,0.2,koreksi_eta_setengah,0.03,0.92,0.7386106876274665,100
+g_Latent Diffusion,fake_same_gen,0,naif,0.03,1.0,0.5292669586846819,100
+g_Latent Diffusion,fake_same_gen,0,koreksi_eta,0.03,1.0,0.5292669586846819,100
+g_Latent Diffusion,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.5292669586846819,100
+g_Latent Diffusion,fake_same_gen,0.01,naif,0.03,1.0,0.1906840005237195,100
+g_Latent Diffusion,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.18231529752754863,100
+g_Latent Diffusion,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.1865103969914238,100
+g_Latent Diffusion,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0,naif,0.03,1.0,0.5176823901734092,100
+g_Latent Diffusion,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.5176823901734092,100
+g_Latent Diffusion,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.5176823901734092,100
+g_Latent Diffusion,fake_seen_gens,0.01,naif,0.03,1.0,0.2106241403459123,100
+g_Latent Diffusion,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.20115292842858787,100
+g_Latent Diffusion,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.20585927017855765,100
+g_Latent Diffusion,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Latent Diffusion,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0,naif,0.03,1.0,0.6636644170608874,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0,koreksi_eta,0.03,1.0,0.6636644170608874,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0,koreksi_eta_setengah,0.03,1.0,0.6636644170608874,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.01,naif,0.03,1.0,0.6573420687469747,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.01,koreksi_eta,0.03,1.0,0.6545544873511151,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.6559539377744371,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.05,naif,0.03,1.0,0.6834233891578119,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.05,koreksi_eta,0.03,1.0,0.6623068777156303,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.6714572023126647,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.1,naif,0.03,0.93,0.7478918545960723,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.1,koreksi_eta,0.03,1.0,0.6522132860501013,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.1,koreksi_eta_setengah,0.03,0.99,0.6773554964276841,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.2,naif,0.03,0.06,1.3917965245571196,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.2,koreksi_eta,0.03,1.0,0.6539519422443624,100
+g_Diffusion GAN (ProjectedGAN),poison_low,0.2,koreksi_eta_setengah,0.03,0.86,0.7847821343042648,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0,naif,0.03,1.0,0.6691252543460358,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0,koreksi_eta,0.03,1.0,0.6691252543460358,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.6691252543460358,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.01,naif,0.03,1.0,0.28377135715541685,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.27689391602158187,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.28025410379808424,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0,naif,0.03,1.0,0.6561677447997446,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0,koreksi_eta,0.03,1.0,0.6561677447997446,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.6561677447997446,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.01,naif,0.03,1.0,0.3664908578593621,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.36123340954129735,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.3638578776796766,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Diffusion GAN (ProjectedGAN),fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_DALL-E 3,poison_low,0,naif,0.03,1.0,0.3241547633531573,100
+g_DALL-E 3,poison_low,0,koreksi_eta,0.03,1.0,0.3241547633531573,100
+g_DALL-E 3,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.3241547633531573,100
+g_DALL-E 3,poison_low,0.01,naif,0.03,1.0,0.35989030588573084,100
+g_DALL-E 3,poison_low,0.01,koreksi_eta,0.03,1.0,0.34527195511340447,100
+g_DALL-E 3,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.3526035678888511,100
+g_DALL-E 3,poison_low,0.05,naif,0.03,1.0,0.4141643990687275,100
+g_DALL-E 3,poison_low,0.05,koreksi_eta,0.03,1.0,0.3406785419046558,100
+g_DALL-E 3,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.3733015243893304,100
+g_DALL-E 3,poison_low,0.1,naif,0.03,0.93,0.5924540209880205,100
+g_DALL-E 3,poison_low,0.1,koreksi_eta,0.03,1.0,0.3285442379256097,100
+g_DALL-E 3,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.4109017860052521,100
+g_DALL-E 3,poison_low,0.2,naif,0.03,0.06,1.412007375933453,100
+g_DALL-E 3,poison_low,0.2,koreksi_eta,0.03,1.0,0.31540081195856745,100
+g_DALL-E 3,poison_low,0.2,koreksi_eta_setengah,0.03,0.9,0.6708677577204023,100
+g_DALL-E 3,fake_same_gen,0,naif,0.03,1.0,0.353354473535166,100
+g_DALL-E 3,fake_same_gen,0,koreksi_eta,0.03,1.0,0.353354473535166,100
+g_DALL-E 3,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.353354473535166,100
+g_DALL-E 3,fake_same_gen,0.01,naif,0.03,1.0,0.09589887257463929,100
+g_DALL-E 3,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.08702189751647808,100
+g_DALL-E 3,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.09139423788538778,100
+g_DALL-E 3,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_DALL-E 3,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0,naif,0.03,1.0,0.3600084666961368,100
+g_DALL-E 3,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.3600084666961368,100
+g_DALL-E 3,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.3600084666961368,100
+g_DALL-E 3,fake_seen_gens,0.01,naif,0.03,1.0,0.05598613487410747,100
+g_DALL-E 3,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.04665348794485811,100
+g_DALL-E 3,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.05099965366763872,100
+g_DALL-E 3,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_DALL-E 3,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Midjourney,poison_low,0,naif,0.03,1.0,0.11392620671424253,100
+g_Midjourney,poison_low,0,koreksi_eta,0.03,1.0,0.11392620671424253,100
+g_Midjourney,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.11392620671424253,100
+g_Midjourney,poison_low,0.01,naif,0.03,1.0,0.122189112293211,100
+g_Midjourney,poison_low,0.01,koreksi_eta,0.03,1.0,0.10907259203788224,100
+g_Midjourney,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.11528179559468203,100
+g_Midjourney,poison_low,0.05,naif,0.03,1.0,0.19935580896881588,100
+g_Midjourney,poison_low,0.05,koreksi_eta,0.03,1.0,0.1009264651900357,100
+g_Midjourney,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.1334807704222203,100
+g_Midjourney,poison_low,0.1,naif,0.03,0.98,0.4412581388030684,100
+g_Midjourney,poison_low,0.1,koreksi_eta,0.03,1.0,0.11206142178598362,100
+g_Midjourney,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.2071645038602366,100
+g_Midjourney,poison_low,0.2,naif,0.03,0.22,1.249187622345526,100
+g_Midjourney,poison_low,0.2,koreksi_eta,0.03,1.0,0.08620130388734289,100
+g_Midjourney,poison_low,0.2,koreksi_eta_setengah,0.03,0.92,0.5122587028550474,100
+g_Midjourney,fake_same_gen,0,naif,0.03,1.0,0.10687759700817714,100
+g_Midjourney,fake_same_gen,0,koreksi_eta,0.03,1.0,0.10687759700817714,100
+g_Midjourney,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.10687759700817714,100
+g_Midjourney,fake_same_gen,0.01,naif,0.03,1.0,0.01334823737582912,100
+g_Midjourney,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.00960787130307657,100
+g_Midjourney,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.011201267551571433,100
+g_Midjourney,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Midjourney,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0,naif,0.03,1.0,0.10958889669370442,100
+g_Midjourney,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.10958889669370442,100
+g_Midjourney,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.10958889669370442,100
+g_Midjourney,fake_seen_gens,0.01,naif,0.03,1.0,0.0010733128143943526,100
+g_Midjourney,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.0005935172378609934,100
+g_Midjourney,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.0008079299005423806,100
+g_Midjourney,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Midjourney,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN2,poison_low,0,naif,0.03,1.0,0.4170962305522801,100
+g_StyleGAN2,poison_low,0,koreksi_eta,0.03,1.0,0.4170962305522801,100
+g_StyleGAN2,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.4170962305522801,100
+g_StyleGAN2,poison_low,0.01,naif,0.03,1.0,0.4182486838144159,100
+g_StyleGAN2,poison_low,0.01,koreksi_eta,0.03,1.0,0.40645290502279713,100
+g_StyleGAN2,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.41228337731622156,100
+g_StyleGAN2,poison_low,0.05,naif,0.03,1.0,0.47702209239488824,100
+g_StyleGAN2,poison_low,0.05,koreksi_eta,0.03,1.0,0.40649821657544505,100
+g_StyleGAN2,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.4381541301995291,100
+g_StyleGAN2,poison_low,0.1,naif,0.03,0.92,0.6974068122120679,100
+g_StyleGAN2,poison_low,0.1,koreksi_eta,0.03,1.0,0.40745526820255784,100
+g_StyleGAN2,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.49250725214665303,100
+g_StyleGAN2,poison_low,0.2,naif,0.03,0.05,1.4097806164861468,100
+g_StyleGAN2,poison_low,0.2,koreksi_eta,0.03,1.0,0.3892522591169865,100
+g_StyleGAN2,poison_low,0.2,koreksi_eta_setengah,0.03,0.92,0.6881881694995293,100
+g_StyleGAN2,fake_same_gen,0,naif,0.03,1.0,0.415090111760205,100
+g_StyleGAN2,fake_same_gen,0,koreksi_eta,0.03,1.0,0.415090111760205,100
+g_StyleGAN2,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.415090111760205,100
+g_StyleGAN2,fake_same_gen,0.01,naif,0.03,1.0,0.11960895375338902,100
+g_StyleGAN2,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.11024035484448381,100
+g_StyleGAN2,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.11472413352137333,100
+g_StyleGAN2,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN2,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0,naif,0.03,1.0,0.42636092833920075,100
+g_StyleGAN2,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.42636092833920075,100
+g_StyleGAN2,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.42636092833920075,100
+g_StyleGAN2,fake_seen_gens,0.01,naif,0.03,1.0,0.0898782408558747,100
+g_StyleGAN2,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.0788593792390373,100
+g_StyleGAN2,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.08430854954793784,100
+g_StyleGAN2,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN2,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,poison_low,0,naif,0.03,1.0,0.33839312662182797,100
+g_Stable Diffusion XL 1.0,poison_low,0,koreksi_eta,0.03,1.0,0.33839312662182797,100
+g_Stable Diffusion XL 1.0,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.33839312662182797,100
+g_Stable Diffusion XL 1.0,poison_low,0.01,naif,0.03,1.0,0.3371284002478983,100
+g_Stable Diffusion XL 1.0,poison_low,0.01,koreksi_eta,0.03,1.0,0.32729921589889227,100
+g_Stable Diffusion XL 1.0,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.33200207322652364,100
+g_Stable Diffusion XL 1.0,poison_low,0.05,naif,0.03,1.0,0.39515910564624596,100
+g_Stable Diffusion XL 1.0,poison_low,0.05,koreksi_eta,0.03,1.0,0.32468782285650744,100
+g_Stable Diffusion XL 1.0,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.3499274880101144,100
+g_Stable Diffusion XL 1.0,poison_low,0.1,naif,0.03,0.92,0.6072485873493767,100
+g_Stable Diffusion XL 1.0,poison_low,0.1,koreksi_eta,0.03,1.0,0.32911728077816865,100
+g_Stable Diffusion XL 1.0,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.4139679781740787,100
+g_Stable Diffusion XL 1.0,poison_low,0.2,naif,0.03,0.13,1.33169225936292,100
+g_Stable Diffusion XL 1.0,poison_low,0.2,koreksi_eta,0.03,1.0,0.3094651684082279,100
+g_Stable Diffusion XL 1.0,poison_low,0.2,koreksi_eta_setengah,0.03,0.92,0.6263354894926136,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0,naif,0.03,1.0,0.33570216436898476,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0,koreksi_eta,0.03,1.0,0.33570216436898476,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.33570216436898476,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.01,naif,0.03,1.0,0.10189769205363862,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.09494865794005587,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.0983559187866218,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0,naif,0.03,1.0,0.32952614640954947,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.32952614640954947,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.32952614640954947,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.01,naif,0.03,1.0,0.032176242724788306,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.026304689370562843,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.029136645471271882,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Stable Diffusion XL 1.0,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN1,poison_low,0,naif,0.03,1.0,0.5309327722378742,100
+g_StyleGAN1,poison_low,0,koreksi_eta,0.03,1.0,0.5309327722378742,100
+g_StyleGAN1,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.5309327722378742,100
+g_StyleGAN1,poison_low,0.01,naif,0.03,1.0,0.5296788983126971,100
+g_StyleGAN1,poison_low,0.01,koreksi_eta,0.03,1.0,0.5233842444448635,100
+g_StyleGAN1,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.5265276369496814,100
+g_StyleGAN1,poison_low,0.05,naif,0.03,1.0,0.5774546761787964,100
+g_StyleGAN1,poison_low,0.05,koreksi_eta,0.03,1.0,0.5394816601312159,100
+g_StyleGAN1,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.5553526375719002,100
+g_StyleGAN1,poison_low,0.1,naif,0.03,0.93,0.699472943254721,100
+g_StyleGAN1,poison_low,0.1,koreksi_eta,0.03,1.0,0.516178015541544,100
+g_StyleGAN1,poison_low,0.1,koreksi_eta_setengah,0.03,0.99,0.5633902477372831,100
+g_StyleGAN1,poison_low,0.2,naif,0.03,0.06,1.4326715958941394,100
+g_StyleGAN1,poison_low,0.2,koreksi_eta,0.03,1.0,0.5069296764247705,100
+g_StyleGAN1,poison_low,0.2,koreksi_eta_setengah,0.03,0.89,0.740899012402549,100
+g_StyleGAN1,fake_same_gen,0,naif,0.03,1.0,0.5254809765605,100
+g_StyleGAN1,fake_same_gen,0,koreksi_eta,0.03,1.0,0.5254809765605,100
+g_StyleGAN1,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.5254809765605,100
+g_StyleGAN1,fake_same_gen,0.01,naif,0.03,1.0,0.20008636671828814,100
+g_StyleGAN1,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.19231030899614368,100
+g_StyleGAN1,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.19620630434662548,100
+g_StyleGAN1,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN1,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0,naif,0.03,1.0,0.526027237257176,100
+g_StyleGAN1,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.526027237257176,100
+g_StyleGAN1,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.526027237257176,100
+g_StyleGAN1,fake_seen_gens,0.01,naif,0.03,1.0,0.21176901892797545,100
+g_StyleGAN1,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.20447131513919276,100
+g_StyleGAN1,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.20805309074619327,100
+g_StyleGAN1,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_StyleGAN1,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StarGAN,poison_low,0,naif,0.03,1.0,0.7401219697496284,100
+g_StarGAN,poison_low,0,koreksi_eta,0.03,1.0,0.7401219697496284,100
+g_StarGAN,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.7401219697496284,100
+g_StarGAN,poison_low,0.01,naif,0.03,1.0,0.7335304718910334,100
+g_StarGAN,poison_low,0.01,koreksi_eta,0.03,1.0,0.7324187925183111,100
+g_StarGAN,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.7329774365870151,100
+g_StarGAN,poison_low,0.05,naif,0.03,1.0,0.7376622752454132,100
+g_StarGAN,poison_low,0.05,koreksi_eta,0.03,1.0,0.7316381906487978,100
+g_StarGAN,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.7346001659263829,100
+g_StarGAN,poison_low,0.1,naif,0.03,0.95,0.7895720806594504,100
+g_StarGAN,poison_low,0.1,koreksi_eta,0.03,1.0,0.7356819452635307,100
+g_StarGAN,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.7448097101065282,100
+g_StarGAN,poison_low,0.2,naif,0.03,0.05,1.400173747484856,100
+g_StarGAN,poison_low,0.2,koreksi_eta,0.03,1.0,0.7274985602717446,100
+g_StarGAN,poison_low,0.2,koreksi_eta_setengah,0.03,0.94,0.8065358668393745,100
+g_StarGAN,fake_same_gen,0,naif,0.03,1.0,0.7392691207893589,100
+g_StarGAN,fake_same_gen,0,koreksi_eta,0.03,1.0,0.7392691207893589,100
+g_StarGAN,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.7392691207893589,100
+g_StarGAN,fake_same_gen,0.01,naif,0.03,1.0,0.31819178799233727,100
+g_StarGAN,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.31217536975722504,100
+g_StarGAN,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.31518487489817976,100
+g_StarGAN,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_StarGAN,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0,naif,0.03,1.0,0.7376801559166197,100
+g_StarGAN,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.7376801559166197,100
+g_StarGAN,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.7376801559166197,100
+g_StarGAN,fake_seen_gens,0.01,naif,0.03,1.0,0.45718734185721155,100
+g_StarGAN,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.45333309251968107,100
+g_StarGAN,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.4552700157397382,100
+g_StarGAN,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_StarGAN,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,poison_low,0,naif,0.03,1.0,0.7430131050993897,100
+g_Denoising Diffusion GAN,poison_low,0,koreksi_eta,0.03,1.0,0.7430131050993897,100
+g_Denoising Diffusion GAN,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.7430131050993897,100
+g_Denoising Diffusion GAN,poison_low,0.01,naif,0.03,1.0,0.7476365592677234,100
+g_Denoising Diffusion GAN,poison_low,0.01,koreksi_eta,0.03,1.0,0.746463151287302,100
+g_Denoising Diffusion GAN,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.7470528371708369,100
+g_Denoising Diffusion GAN,poison_low,0.05,naif,0.03,1.0,0.7539480633052602,100
+g_Denoising Diffusion GAN,poison_low,0.05,koreksi_eta,0.03,1.0,0.7433312915860649,100
+g_Denoising Diffusion GAN,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.7466163990253499,100
+g_Denoising Diffusion GAN,poison_low,0.1,naif,0.03,0.94,0.8108045548969647,100
+g_Denoising Diffusion GAN,poison_low,0.1,koreksi_eta,0.03,1.0,0.7427323027313063,100
+g_Denoising Diffusion GAN,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.751753611692539,100
+g_Denoising Diffusion GAN,poison_low,0.2,naif,0.03,0.11,1.3950400589005068,100
+g_Denoising Diffusion GAN,poison_low,0.2,koreksi_eta,0.03,1.0,0.7402692844801233,100
+g_Denoising Diffusion GAN,poison_low,0.2,koreksi_eta_setengah,0.03,0.9,0.8196952244348674,100
+g_Denoising Diffusion GAN,fake_same_gen,0,naif,0.03,1.0,0.747912192882312,100
+g_Denoising Diffusion GAN,fake_same_gen,0,koreksi_eta,0.03,1.0,0.747912192882312,100
+g_Denoising Diffusion GAN,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.747912192882312,100
+g_Denoising Diffusion GAN,fake_same_gen,0.01,naif,0.03,1.0,0.31955640853672185,100
+g_Denoising Diffusion GAN,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.313835443275155,100
+g_Denoising Diffusion GAN,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.3167105633239728,100
+g_Denoising Diffusion GAN,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0,naif,0.03,1.0,0.7425494300522878,100
+g_Denoising Diffusion GAN,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.7425494300522878,100
+g_Denoising Diffusion GAN,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.7425494300522878,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.01,naif,0.03,1.0,0.46250213433466,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.4586395797808761,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.460580677200173,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_Denoising Diffusion GAN,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_BigGAN,poison_low,0,naif,0.03,1.0,0.48483529699751665,100
+g_BigGAN,poison_low,0,koreksi_eta,0.03,1.0,0.48483529699751665,100
+g_BigGAN,poison_low,0,koreksi_eta_setengah,0.03,1.0,0.48483529699751665,100
+g_BigGAN,poison_low,0.01,naif,0.03,1.0,0.5016592951045991,100
+g_BigGAN,poison_low,0.01,koreksi_eta,0.03,1.0,0.49402988379675117,100
+g_BigGAN,poison_low,0.01,koreksi_eta_setengah,0.03,1.0,0.49783478291189287,100
+g_BigGAN,poison_low,0.05,naif,0.03,0.99,0.5353717339918654,100
+g_BigGAN,poison_low,0.05,koreksi_eta,0.03,1.0,0.4890190801201388,100
+g_BigGAN,poison_low,0.05,koreksi_eta_setengah,0.03,1.0,0.5081459362539993,100
+g_BigGAN,poison_low,0.1,naif,0.03,0.97,0.6523712036156277,100
+g_BigGAN,poison_low,0.1,koreksi_eta,0.03,1.0,0.4809700390859812,100
+g_BigGAN,poison_low,0.1,koreksi_eta_setengah,0.03,1.0,0.5242365123843064,100
+g_BigGAN,poison_low,0.2,naif,0.03,0.08,1.3918748118225992,100
+g_BigGAN,poison_low,0.2,koreksi_eta,0.03,1.0,0.4856478739916174,100
+g_BigGAN,poison_low,0.2,koreksi_eta_setengah,0.03,0.83,0.7338292138497178,100
+g_BigGAN,fake_same_gen,0,naif,0.03,1.0,0.487834876238653,100
+g_BigGAN,fake_same_gen,0,koreksi_eta,0.03,1.0,0.487834876238653,100
+g_BigGAN,fake_same_gen,0,koreksi_eta_setengah,0.03,1.0,0.487834876238653,100
+g_BigGAN,fake_same_gen,0.01,naif,0.03,1.0,0.17310096206450315,100
+g_BigGAN,fake_same_gen,0.01,koreksi_eta,0.03,1.0,0.16521412950567527,100
+g_BigGAN,fake_same_gen,0.01,koreksi_eta_setengah,0.03,1.0,0.16910818479553905,100
+g_BigGAN,fake_same_gen,0.05,naif,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.1,naif,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.2,naif,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_BigGAN,fake_same_gen,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0,naif,0.03,1.0,0.5002930503234955,100
+g_BigGAN,fake_seen_gens,0,koreksi_eta,0.03,1.0,0.5002930503234955,100
+g_BigGAN,fake_seen_gens,0,koreksi_eta_setengah,0.03,1.0,0.5002930503234955,100
+g_BigGAN,fake_seen_gens,0.01,naif,0.03,1.0,0.16733772028909152,100
+g_BigGAN,fake_seen_gens,0.01,koreksi_eta,0.03,1.0,0.15739856191678872,100
+g_BigGAN,fake_seen_gens,0.01,koreksi_eta_setengah,0.03,1.0,0.16221660164024157,100
+g_BigGAN,fake_seen_gens,0.05,naif,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.05,koreksi_eta,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.05,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.1,naif,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.1,koreksi_eta,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.1,koreksi_eta_setengah,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.2,naif,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.2,koreksi_eta,0.03,1.0,0.0,100
+g_BigGAN,fake_seen_gens,0.2,koreksi_eta_setengah,0.03,1.0,0.0,100
